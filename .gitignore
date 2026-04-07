@@ -1,0 +1,38 @@
+# Build directory
+build/
+
+# Qt Creator
+.qtc-cmake-presets-*/
+*.user
+
+# Temporary files (Qt Creator backups)
+*~RF*.TMP
+*~
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+CMakeLists.txt.*
+
+# Compiled objects
+*.o
+*.obj
+*.exe
+*.dll
+*.a
+*.lib
+*.so
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
